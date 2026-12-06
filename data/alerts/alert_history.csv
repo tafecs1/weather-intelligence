@@ -880,3 +880,56 @@ Mizoram,Saitual,AMBER,Dry spell; Low temperature (indicative),2026-12-05,0.0,Not
 Assam,Biswanath,AMBER,Rain,2026-12-07,27.5,High,73.0,2026-12-05,2026-12-05 07:09 IST
 Assam,Dhemaji,AMBER,Rain,2026-12-06,25.1,High,75.0,2026-12-05,2026-12-05 07:09 IST
 Assam,Charaideo,AMBER,Rain,2026-12-07,20.8,High,78.0,2026-12-05,2026-12-05 07:09 IST
+Jammu and Kashmir,Kupwara,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,6.8,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Budgam,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,14.5,High,82.7,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Poonch,RED,Frost risk (indicative); Rain,2026-12-06,34.2,High,98.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Rajouri,AMBER,Low temperature (indicative); Rain,2026-12-07,11.7,High,88.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Kathua,AMBER,Low temperature (indicative); Rain,2026-12-06,22.2,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Baramulla,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,39.0,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Bandipora,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,2.7,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Srinagar,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,14.6,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Ganderbal,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,14.6,High,81.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Shopian,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,15.2,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Anantnag,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-06,35.1,High,85.3,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Doda,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,10.7,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Kishtwar,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-06,16.1,High,92.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Udhampur,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,30.6,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Reasi,AMBER,Low temperature (indicative); Rain,2026-12-09,42.0,High,84.0,2026-12-06,2026-12-06 06:56 IST
+Jammu and Kashmir,Samba,AMBER,Rain,2026-12-10,28.5,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Himachal Pradesh,Chamba,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,2.7,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Himachal Pradesh,Kangra,AMBER,Low temperature (indicative); Rain,2026-12-07,6.3,Low,72.8,2026-12-06,2026-12-06 06:56 IST
+Himachal Pradesh,Lahul and Spiti,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,5.3,High,79.3,2026-12-06,2026-12-06 06:56 IST
+Himachal Pradesh,Mandi,AMBER,Low temperature (indicative); Rain,2026-12-07,61.2,High,85.8,2026-12-06,2026-12-06 06:56 IST
+Himachal Pradesh,Hamirpur,AMBER,Rain,2026-12-10,45.3,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Himachal Pradesh,Una,AMBER,Rain,2026-12-10,30.9,High,76.0,2026-12-06,2026-12-06 06:56 IST
+Himachal Pradesh,Bilaspur,AMBER,Rain,2026-12-10,29.7,High,79.3,2026-12-06,2026-12-06 06:56 IST
+Himachal Pradesh,Shimla,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,48.3,High,83.6,2026-12-06,2026-12-06 06:56 IST
+Punjab,Moga,AMBER,Rain,2026-12-10,3.0,Low,64.0,2026-12-06,2026-12-06 06:56 IST
+Punjab,Rupnagar,AMBER,Rain,2026-12-10,43.5,Medium,72.0,2026-12-06,2026-12-06 06:56 IST
+Punjab,S.a.s Nagar,AMBER,Rain,2026-12-10,33.0,Medium,75.3,2026-12-06,2026-12-06 06:56 IST
+Uttarakhand,Uttar Kashi,AMBER,Low temperature (indicative); Rain,2026-12-06,11.4,Medium,76.0,2026-12-06,2026-12-06 06:56 IST
+Uttarakhand,Rudra Prayag,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-10,24.3,Medium,82.0,2026-12-06,2026-12-06 06:56 IST
+Uttarakhand,Tehri Garhwal,AMBER,Low temperature (indicative); Rain,2026-12-06,18.3,Medium,83.1,2026-12-06,2026-12-06 06:56 IST
+Uttarakhand,Pauri Garhwal,AMBER,Dry spell; Low temperature (indicative); Rain,2026-12-07,8.7,Medium,75.1,2026-12-06,2026-12-06 06:56 IST
+Uttarakhand,Bageshwar,AMBER,Dry spell; Low temperature (indicative),2026-12-07,0.0,Not supplied,76.0,2026-12-06,2026-12-06 06:56 IST
+Uttarakhand,Haridwar,AMBER,Dry spell; Rain,2026-12-11,16.2,High,70.7,2026-12-06,2026-12-06 06:56 IST
+Haryana,Yamunanagar,AMBER,Dry spell; Rain,2026-12-11,16.2,High,69.0,2026-12-06,2026-12-06 06:56 IST
+Sikkim,Gangtok,AMBER,Rain,2026-12-09,17.1,High,86.0,2026-12-06,2026-12-06 06:56 IST
+Sikkim,Pakyong,AMBER,Rain,2026-12-09,17.1,High,76.0,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,West Kameng,AMBER,Rain,2026-12-06,40.1,High,76.6,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,East Kameng,AMBER,Low temperature (indicative); Rain,2026-12-10,9.5,High,75.1,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,Siang,AMBER,Rain,2026-12-06,42.3,High,87.6,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,Leparada,AMBER,Low temperature (indicative); Rain,2026-12-09,31.7,High,77.3,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,Upper Siang,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-06,40.2,High,86.5,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,Lower Subansiri,AMBER,Low temperature (indicative); Rain,2026-12-10,24.9,High,76.0,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,Kurung Kumey,AMBER,Low temperature (indicative); Rain,2026-12-06,78.4,High,78.7,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,Dibang Valley,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-06,58.8,High,92.0,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,Lohit,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-06,58.8,High,85.3,2026-12-06,2026-12-06 06:56 IST
+Arunachal Pradesh,Anjaw,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-06,50.4,High,82.0,2026-12-06,2026-12-06 06:56 IST
+Nagaland,Tuensang,AMBER,Low temperature (indicative); Rain,2026-12-11,2.5,Low,60.0,2026-12-06,2026-12-06 06:56 IST
+Nagaland,Noklak,AMBER,Dry spell; Low temperature (indicative),2026-12-10,0.0,Not supplied,66.0,2026-12-06,2026-12-06 06:56 IST
+Manipur,Pherzawl,AMBER,Dry spell; Low temperature (indicative),2026-12-08,0.0,Not supplied,68.0,2026-12-06,2026-12-06 06:56 IST
+Mizoram,Saitual,AMBER,Dry spell; Low temperature (indicative),2026-12-06,0.0,Not supplied,72.0,2026-12-06,2026-12-06 06:56 IST
+Meghalaya,Eastern West Khasi Hills,AMBER,Dry spell; Low temperature (indicative),2026-12-09,0.0,Not supplied,66.0,2026-12-06,2026-12-06 06:56 IST
+Assam,Tinsukia,AMBER,Rain,2026-12-07,47.8,High,85.0,2026-12-06,2026-12-06 06:56 IST
+Assam,Jorhat,AMBER,Rain,2026-12-06,32.5,High,76.0,2026-12-06,2026-12-06 06:56 IST
