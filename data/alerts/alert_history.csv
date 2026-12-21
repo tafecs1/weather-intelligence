@@ -1871,3 +1871,86 @@ Mizoram,Saitual,AMBER,Dry spell; Low temperature (indicative),2026-12-20,0.0,Not
 Meghalaya,Eastern West Khasi Hills,AMBER,Dry spell; Low temperature (indicative),2026-12-20,0.0,Not supplied,72.0,2026-12-20,2026-12-20 10:30 IST
 Kerala,Pathanamthitta,AMBER,Dry spell; Rain,2026-12-26,18.0,High,70.7,2026-12-20,2026-12-20 10:30 IST
 Tamil Nadu,Tuticorin,AMBER,Dry spell; Rain,2026-12-26,19.2,Medium,68.9,2026-12-20,2026-12-20 10:30 IST
+Jammu and Kashmir,Kupwara,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-21,30.9,High,92.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Budgam,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,50.8,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Ladakh,Kargil,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,19.5,High,76.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Poonch,RED,Frost risk (indicative); Low temperature (indicative); Rain,2026-12-25,21.1,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Rajouri,RED,Low temperature (indicative); Rain,2026-12-25,3.1,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Kathua,RED,Frost risk (indicative); Rain,2026-12-27,105.3,High,90.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Baramulla,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,41.4,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Bandipora,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,24.7,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Srinagar,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,44.6,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Ganderbal,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,44.6,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Pulwama,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,18.3,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Shopian,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,69.5,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Anantnag,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-21,85.9,High,100.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Kulgam,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,14.7,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Doda,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,9.8,High,86.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Ramban,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,41.8,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Kishtwar,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-21,47.0,High,92.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Udhampur,RED,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,7.9,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Reasi,RED,Low temperature (indicative); Rain,2026-12-25,4.4,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Jammu,RED,Rain,2026-12-25,164.4,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Jammu and Kashmir,Samba,RED,Rain,2026-12-25,153.0,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Chamba,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-25,98.4,High,86.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Kangra,AMBER,Low temperature (indicative); Rain,2026-12-25,40.8,High,86.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Lahul and Spiti,AMBER,Low temperature (high elevation: usual for altitude); Rain,2026-12-21,30.9,High,92.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Kullu,AMBER,Dry spell; Low temperature (high elevation: usual for altitude); Rain,2026-12-27,15.6,High,72.6,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Mandi,AMBER,Low temperature (indicative); Rain,2026-12-24,5.7,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Hamirpur,AMBER,Low temperature (indicative); Rain,2026-12-27,7.2,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Una,AMBER,Rain,2026-12-27,13.8,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Bilaspur,AMBER,Rain,2026-12-27,5.7,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Solan,AMBER,Dry spell; Low temperature (indicative); Rain,2026-12-27,38.4,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Sirmaur,AMBER,Dry spell; Low temperature (high elevation: usual for altitude); Rain,2026-12-27,33.0,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Himachal Pradesh,Shimla,AMBER,Dry spell; Low temperature (high elevation: usual for altitude); Rain,2026-12-26,36.0,Medium,71.8,2026-12-21,2026-12-21 11:11 IST
+Punjab,Pathankot,AMBER,Rain,2026-12-25,86.7,High,86.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Gurdaspur,RED,Rain,2026-12-25,105.0,High,94.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Kapurthala,AMBER,Dry spell; Rain,2026-12-26,64.5,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Jalandhar,AMBER,Rain,2026-12-25,59.7,High,86.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Hoshiarpur,AMBER,Rain,2026-12-27,6.6,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Shahid Bhagat Singh Nagar,AMBER,Rain,2026-12-27,2.7,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Fatehgarh Sahib,AMBER,Dry spell; Rain,2026-12-27,60.6,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Ludhiana,AMBER,Rain,2026-12-27,13.5,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Moga,AMBER,Dry spell; Rain,2026-12-26,79.8,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Ferozepur,RED,Rain,2026-12-25,97.8,Medium,90.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Fazilka,AMBER,Rain,2026-12-25,43.2,Medium,82.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Sri Muktsar Sahib,AMBER,Rain,2026-12-25,84.6,Medium,82.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Faridkot,AMBER,Rain,2026-12-25,68.4,Medium,82.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Bathinda,AMBER,Dry spell; Rain,2026-12-26,32.1,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Mansa,AMBER,Rain,2026-12-27,2.7,Medium,73.3,2026-12-21,2026-12-21 11:11 IST
+Punjab,Patiala,AMBER,Dry spell; Rain,2026-12-27,40.2,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Amritsar,AMBER,Rain,2026-12-25,122.7,High,86.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Tarn Taran,AMBER,Rain,2026-12-25,104.7,High,86.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Rupnagar,AMBER,Dry spell; Rain,2026-12-27,30.0,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,S.a.s Nagar,AMBER,Dry spell; Rain,2026-12-27,45.6,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Malerkotla,AMBER,Rain,2026-12-27,5.7,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Sangrur,AMBER,Dry spell; Rain,2026-12-27,26.1,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Punjab,Barnala,AMBER,Rain,2026-12-27,2.7,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Chandigarh,Chandigarh,AMBER,Dry spell; Rain,2026-12-27,39.6,High,84.0,2026-12-21,2026-12-21 11:11 IST
+Uttarakhand,Uttar Kashi,AMBER,Dry spell; Low temperature (indicative); Rain,2026-12-22,7.8,Medium,70.7,2026-12-21,2026-12-21 11:11 IST
+Uttarakhand,Tehri Garhwal,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,76.3,2026-12-21,2026-12-21 11:11 IST
+Uttarakhand,Pauri Garhwal,AMBER,Dry spell; Low temperature (indicative); Rain,2026-12-23,3.6,Low,65.7,2026-12-21,2026-12-21 11:11 IST
+Uttarakhand,Bageshwar,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,70.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Panchkula,AMBER,Dry spell; Rain,2026-12-27,51.6,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Ambala,AMBER,Dry spell; Rain,2026-12-27,39.6,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Yamunanagar,AMBER,Dry spell; Rain,2026-12-27,30.0,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Kurukshetra,AMBER,Dry spell; Rain,2026-12-27,38.4,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Kaithal,AMBER,Dry spell; Rain,2026-12-27,27.6,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Karnal,AMBER,Dry spell; Rain,2026-12-27,31.2,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Panipat,AMBER,Dry spell; Rain,2026-12-27,29.4,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Sonipat,AMBER,Dry spell; Rain,2026-12-27,15.6,Low,67.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Jind,AMBER,Dry spell; Rain,2026-12-27,17.4,Medium,75.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Sirsa,AMBER,Rain,2026-12-25,47.1,High,86.0,2026-12-21,2026-12-21 11:11 IST
+Haryana,Bhiwani,AMBER,Dry spell; Rain,2026-12-27,18.6,Medium,68.0,2026-12-21,2026-12-21 11:11 IST
+Rajasthan,Hanumangarh,AMBER,Rain,2026-12-25,24.9,High,68.9,2026-12-21,2026-12-21 11:11 IST
+Uttar Pradesh,Saharanpur,AMBER,Dry spell; Rain,2026-12-27,32.4,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Uttar Pradesh,Shamli,AMBER,Dry spell; Rain,2026-12-27,19.2,Medium,80.0,2026-12-21,2026-12-21 11:11 IST
+Arunachal Pradesh,East Kameng,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,68.7,2026-12-21,2026-12-21 11:11 IST
+Arunachal Pradesh,Leparada,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,75.3,2026-12-21,2026-12-21 11:11 IST
+Arunachal Pradesh,Lower Subansiri,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,70.0,2026-12-21,2026-12-21 11:11 IST
+Arunachal Pradesh,Kurung Kumey,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,65.3,2026-12-21,2026-12-21 11:11 IST
+Nagaland,Noklak,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,77.0,2026-12-21,2026-12-21 11:11 IST
+Nagaland,Longleng,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,70.0,2026-12-21,2026-12-21 11:11 IST
+Manipur,Pherzawl,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,72.0,2026-12-21,2026-12-21 11:11 IST
+Mizoram,Saitual,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,72.0,2026-12-21,2026-12-21 11:11 IST
+Meghalaya,Eastern West Khasi Hills,AMBER,Dry spell; Low temperature (indicative),2026-12-21,0.0,Not supplied,72.0,2026-12-21,2026-12-21 11:11 IST
