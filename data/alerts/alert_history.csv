@@ -2841,3 +2841,55 @@ Manipur,Pherzawl,AMBER,Dry spell; Low temperature (indicative),2027-01-03,0.0,No
 Mizoram,Saitual,AMBER,Dry spell; Low temperature (indicative),2026-12-31,0.0,Not supplied,72.0,2026-12-31,2026-12-31 11:52 IST
 Meghalaya,Eastern West Khasi Hills,AMBER,Dry spell; Low temperature (indicative),2026-12-31,0.0,Not supplied,72.0,2026-12-31,2026-12-31 11:52 IST
 Tamil Nadu,Tirunelveli,AMBER,Dry spell; Rain,2027-01-05,35.1,High,78.3,2026-12-31,2026-12-31 11:52 IST
+Jammu and Kashmir,Kupwara,AMBER,Low temperature (high elevation: usual for altitude); Rain,2027-01-02,45.6,High,90.0,2027-01-01,2027-01-01 12:25 IST
+Jammu and Kashmir,Budgam,AMBER,Low temperature (high elevation: usual for altitude); Rain,2027-01-02,76.3,High,80.0,2027-01-01,2027-01-01 12:25 IST
+Jammu and Kashmir,Poonch,RED,Frost risk (indicative); Low temperature (indicative); Rain,2027-01-04,8.4,High,82.0,2027-01-01,2027-01-01 12:25 IST
+Jammu and Kashmir,Kathua,AMBER,Dry spell; Low temperature (indicative); Rain,2027-01-01,10.5,High,82.0,2027-01-01,2027-01-01 12:25 IST
+Jammu and Kashmir,Baramulla,AMBER,Low temperature (high elevation: usual for altitude); Rain,2027-01-02,34.0,High,77.5,2027-01-01,2027-01-01 12:25 IST
+Jammu and Kashmir,Srinagar,AMBER,Low temperature (high elevation: usual for altitude); Rain,2027-01-03,61.0,High,88.0,2027-01-01,2027-01-01 12:25 IST
+Jammu and Kashmir,Ganderbal,AMBER,Low temperature (high elevation: usual for altitude); Rain,2027-01-03,61.0,High,73.0,2027-01-01,2027-01-01 12:25 IST
+Jammu and Kashmir,Shopian,AMBER,Low temperature (high elevation: usual for altitude); Rain,2027-01-02,38.2,High,90.0,2027-01-01,2027-01-01 12:25 IST
+Jammu and Kashmir,Kishtwar,AMBER,Low temperature (high elevation: usual for altitude); Rain,2027-01-03,73.1,High,83.0,2027-01-01,2027-01-01 12:25 IST
+Jammu and Kashmir,Jammu,AMBER,Dry spell; Low temperature (indicative); Rain,2027-01-01,3.6,Medium,86.0,2027-01-01,2027-01-01 12:25 IST
+Himachal Pradesh,Kangra,AMBER,Dry spell; Low temperature (indicative); Rain,2027-01-01,6.6,High,78.2,2027-01-01,2027-01-01 12:25 IST
+Himachal Pradesh,Lahul and Spiti,AMBER,Low temperature (high elevation: usual for altitude); Rain,2027-01-02,50.0,High,76.7,2027-01-01,2027-01-01 12:25 IST
+Himachal Pradesh,Mandi,AMBER,Dry spell; Low temperature (indicative),2027-01-01,0.0,Not supplied,74.2,2027-01-01,2027-01-01 12:25 IST
+Himachal Pradesh,Una,AMBER,Dry spell; Low temperature (indicative); Rain,2027-01-01,11.4,High,80.0,2027-01-01,2027-01-01 12:25 IST
+Himachal Pradesh,Solan,AMBER,Dry spell; Low temperature (indicative); Rain,2027-01-01,8.7,High,78.9,2027-01-01,2027-01-01 12:25 IST
+Punjab,Hoshiarpur,AMBER,Dry spell; Low temperature (indicative); Rain,2027-01-01,5.4,High,75.0,2027-01-01,2027-01-01 12:25 IST
+Punjab,Ludhiana,AMBER,Dry spell; Rain,2027-01-07,32.7,High,69.7,2027-01-01,2027-01-01 12:25 IST
+Punjab,Amritsar,AMBER,Dry spell; Low temperature (indicative),2027-01-01,0.0,Not supplied,72.0,2027-01-01,2027-01-01 12:25 IST
+Punjab,Tarn Taran,AMBER,Dry spell; Low temperature (indicative),2027-01-01,0.0,Not supplied,82.0,2027-01-01,2027-01-01 12:25 IST
+Punjab,Barnala,AMBER,Dry spell; Low temperature (indicative); Rain,2027-01-01,9.0,Medium,86.0,2027-01-01,2027-01-01 12:25 IST
+Uttarakhand,Uttar Kashi,RED,Dry spell; Frost risk (indicative); Low temperature (indicative); Rain,2027-01-01,3.6,Medium,80.7,2027-01-01,2027-01-01 12:25 IST
+Uttarakhand,Tehri Garhwal,AMBER,Dry spell; Low temperature (indicative),2027-01-01,0.0,Not supplied,76.3,2027-01-01,2027-01-01 12:25 IST
+Uttarakhand,Pauri Garhwal,AMBER,Dry spell; Low temperature (indicative),2027-01-07,0.0,Not supplied,65.1,2027-01-01,2027-01-01 12:25 IST
+Uttarakhand,Bageshwar,AMBER,Dry spell; Low temperature (indicative),2027-01-01,0.0,Not supplied,74.0,2027-01-01,2027-01-01 12:25 IST
+Delhi,North,AMBER,Dry spell; Rain,2027-01-07,19.8,High,77.3,2027-01-01,2027-01-01 12:25 IST
+Uttar Pradesh,Aligarh,AMBER,Dry spell; Rain,2027-01-07,21.3,Medium,68.0,2027-01-01,2027-01-01 12:25 IST
+Uttar Pradesh,Budaun,AMBER,Dry spell; Rain,2027-01-06,27.3,Medium,76.0,2027-01-01,2027-01-01 12:25 IST
+Uttar Pradesh,Pilibhit,AMBER,Dry spell; Rain,2027-01-07,18.6,High,84.0,2027-01-01,2027-01-01 12:25 IST
+Uttar Pradesh,Shahjahanpur,AMBER,Dry spell; Rain,2027-01-07,21.6,High,84.0,2027-01-01,2027-01-01 12:25 IST
+Arunachal Pradesh,East Kameng,AMBER,Dry spell; Low temperature (indicative),2027-01-03,0.0,Not supplied,64.7,2027-01-01,2027-01-01 12:25 IST
+Arunachal Pradesh,Lower Subansiri,AMBER,Dry spell; Low temperature (indicative),2027-01-03,0.0,Not supplied,62.0,2027-01-01,2027-01-01 12:25 IST
+Arunachal Pradesh,Kurung Kumey,AMBER,Dry spell; Low temperature (indicative); Rain,2027-01-03,9.4,High,69.3,2027-01-01,2027-01-01 12:25 IST
+Arunachal Pradesh,Lohit,AMBER,Dry spell; Low temperature (high elevation: usual for altitude); Rain,2027-01-06,22.2,High,70.7,2027-01-01,2027-01-01 12:25 IST
+Nagaland,Noklak,AMBER,Dry spell; Low temperature (indicative),2027-01-01,0.0,Not supplied,77.0,2027-01-01,2027-01-01 12:25 IST
+Manipur,Pherzawl,AMBER,Dry spell; Low temperature (indicative),2027-01-01,0.0,Not supplied,72.0,2027-01-01,2027-01-01 12:25 IST
+Manipur,Kamjong,AMBER,Dry spell; Low temperature (indicative),2027-01-03,0.0,Not supplied,64.7,2027-01-01,2027-01-01 12:25 IST
+Mizoram,Saitual,AMBER,Dry spell; Low temperature (indicative),2027-01-01,0.0,Not supplied,72.0,2027-01-01,2027-01-01 12:25 IST
+Meghalaya,Eastern West Khasi Hills,AMBER,Dry spell; Low temperature (indicative),2027-01-01,0.0,Not supplied,72.0,2027-01-01,2027-01-01 12:25 IST
+Madhya Pradesh,Bhopal,AMBER,Dry spell; Rain,2027-01-07,18.3,Low,63.7,2027-01-01,2027-01-01 12:25 IST
+Andhra Pradesh,Annamayya,AMBER,Dry spell; Rain,2027-01-07,16.8,Low,59.0,2027-01-01,2027-01-01 12:25 IST
+Andhra Pradesh,Anantapur,AMBER,Dry spell; Rain,2027-01-07,16.2,Medium,72.9,2027-01-01,2027-01-01 12:25 IST
+Andhra Pradesh,Sri Sathya Sai,AMBER,Dry spell; Rain,2027-01-06,22.5,Medium,66.9,2027-01-01,2027-01-01 12:25 IST
+Andhra Pradesh,Chittoor,AMBER,Dry spell; Rain,2027-01-06,21.6,Medium,63.9,2027-01-01,2027-01-01 12:25 IST
+Tamil Nadu,Namakkal,AMBER,Dry spell; Rain,2027-01-06,25.8,High,69.0,2027-01-01,2027-01-01 12:25 IST
+Tamil Nadu,Dindigul,AMBER,Rain,2027-01-05,48.3,Medium,70.9,2027-01-01,2027-01-01 12:25 IST
+Tamil Nadu,Sivaganga,AMBER,Rain,2027-01-05,24.9,High,70.4,2027-01-01,2027-01-01 12:25 IST
+Tamil Nadu,Madurai,AMBER,Rain,2027-01-05,31.8,Medium,69.3,2027-01-01,2027-01-01 12:25 IST
+Tamil Nadu,Virudhunagar,AMBER,Rain,2027-01-05,33.9,High,77.1,2027-01-01,2027-01-01 12:25 IST
+Tamil Nadu,Tuticorin,AMBER,Rain,2027-01-04,34.6,Low,74.6,2027-01-01,2027-01-01 12:25 IST
+Tamil Nadu,Tenkasi,AMBER,Rain,2027-01-05,48.9,High,71.0,2027-01-01,2027-01-01 12:25 IST
+Tamil Nadu,Tirunelveli,AMBER,Rain,2027-01-05,72.0,High,83.1,2027-01-01,2027-01-01 12:25 IST
+Tamil Nadu,Tiruppur,AMBER,Dry spell; Rain,2027-01-06,34.2,Medium,64.4,2027-01-01,2027-01-01 12:25 IST
